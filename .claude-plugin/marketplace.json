@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "veriphone",
+  "description": "Phone number validation and carrier lookup by Veriphone",
+  "owner": { "name": "Veriphone", "email": "support@veriphone.io" },
+  "plugins": [
+    {
+      "name": "veriphone",
+      "source": "./plugins/veriphone",
+      "description": "Check phone numbers from Claude: valid or not, mobile, landline or VoIP, carrier and country, for 243 countries.",
+      "category": "productivity",
+      "homepage": "https://veriphone.io/integrations"
+    }
+  ]
+}

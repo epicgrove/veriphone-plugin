@@ -1,0 +1,16 @@
+{
+  "name": "veriphone",
+  "displayName": "Veriphone",
+  "version": "1.0.0",
+  "description": "Check phone numbers from Claude: valid or not, mobile, landline or VoIP, carrier and country, for 243 countries. Sign in with your Veriphone account; 1,000 lookups a month are free.",
+  "author": { "name": "Veriphone", "email": "support@veriphone.io", "url": "https://veriphone.io" },
+  "homepage": "https://veriphone.io/integrations",
+  "repository": "https://github.com/epicgrove/veriphone-plugin",
+  "license": "MIT",
+  "keywords": ["phone number", "phone validation", "carrier lookup", "line type", "voip", "mcp"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://veriphone.io/docs/mcp",
+  "supportUrl": "https://veriphone.io/contact",
+  "privacyPolicyUrl": "https://veriphone.io/privacy",
+  "termsOfServiceUrl": "https://veriphone.io/terms"
+}
