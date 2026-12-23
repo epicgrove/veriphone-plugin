@@ -12,7 +12,7 @@ claude plugin marketplace add epicgrove/veriphone-plugin
 claude plugin install veriphone@veriphone
 ```
 
-Then type `/mcp` in Claude Code, choose **veriphone** and sign in. New to Veriphone? Create an account on the same page: 1,000 credits every month are free, no card.
+Then type `/mcp` in Claude Code, choose **veriphone** and sign in. New to Veriphone? Create an account on the same page: 1,000 standard lookups every month are free, no card.
 
 ## Ask
 
@@ -26,7 +26,7 @@ Then type `/mcp` in Claude Code, choose **veriphone** and sign in. New to Veriph
 | Lookup | Credits |
 |---|---|
 | Standard: valid or not, line type, carrier, country | 1 |
-| Current carrier: adds the carrier serving the number today | 10, or 1 when it cannot be resolved |
+| Current carrier: adds the carrier serving the number today | 10, or 1 when it cannot be resolved; needs a plan or a credit pack |
 | Credits, coverage, example numbers | free |
 
 ## Your data

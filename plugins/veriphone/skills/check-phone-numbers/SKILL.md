@@ -5,7 +5,7 @@ description: Check phone numbers with Veriphone. Use when someone wants to know 
 
 # Check phone numbers with Veriphone
 
-The `veriphone` MCP server does the lookups. If a tool asks for a sign-in, tell the person to type `/mcp`, choose veriphone and sign in. An account is free: 1,000 credits a month, no card.
+The `veriphone` MCP server does the lookups. If a tool asks for a sign-in, tell the person to type `/mcp`, choose veriphone and sign in. An account is free: 1,000 standard lookups a month, no card.
 
 ## Which lookup
 
@@ -16,6 +16,7 @@ The `veriphone` MCP server does the lookups. If a tool asks for a sign-in, tell 
 
 - Start with the standard lookup. Its `carrier` is the one the number was first given to; a ported number has moved since.
 - Choose the current carrier lookup only when the answer depends on today's carrier: routing, deliverability, a carrier filter, "was it ported".
+- The free monthly credits do not pay for it: it needs a paid plan or a credit pack (https://app.veriphone.io/app/credits). On a free account without one, say so before trying.
 - `current_coverage` says whether a country has the current carrier lookup. It is free.
 - An invalid number is an answer and costs the same credit. Errors cost nothing.
 
